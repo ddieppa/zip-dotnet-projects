@@ -1,0 +1,34 @@
+# PowerShell
+*.ps1xml
+
+# Log files
+*.log
+ZipProcess_*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+
+# Output folders (if testing locally)
+*_zipped/
+*_zipped_*/
+
+# Test zip files
+*.zip
+
